@@ -1,0 +1,11 @@
+{
+  "name": "atproto-lexicons",
+  "description": "Install and build AT Protocol Lexicon schemas for TypeScript projects using the @atproto/lex CLI. Provides skills for setting up lexicons and a slash command for quick installation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Community"
+  },
+  "license": "MIT",
+  "keywords": ["atproto", "bluesky", "lexicon", "typescript", "feed-generator", "bot"],
+  "repository": ""
+}
